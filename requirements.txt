@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+statsmodels>=0.14
+linearmodels>=5.3
+fredapi>=0.5
+eurostat>=0.2
+scipy>=1.10
+jupyter>=1.0
+jupyterlab>=4.0
